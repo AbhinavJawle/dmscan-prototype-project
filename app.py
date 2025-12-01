@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-st.set_page_config(page_title="dmscan", page_icon="⚡", layout="wide")
+st.set_page_config(page_title="dmscan", page_icon="🛒", layout="wide")
 
 api_key = os.getenv("GEMINI_API_KEY")
 if api_key:
@@ -18,7 +18,7 @@ else:
     st.stop()
 
 st.title("dmscan")
-st.markdown("Extrahiere strukturierte Daten aus Rechnungen in Sekunden.")
+st.markdown("Automatisierte Verarbeitung von Quittungen im **Mein dm**-Ökosystem. (Nur Prototyp-Projekt)")
 st.markdown("---")
 
 col_controls, col_preview = st.columns([1, 1], gap="medium")
