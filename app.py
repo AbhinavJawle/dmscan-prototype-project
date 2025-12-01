@@ -17,7 +17,7 @@ else:
     st.error("API-Key fehlt! Bitte überprüfe deine .env Datei.")
     st.stop()
 
-st.title("dmscan")
+st.title("dm-scan")
 st.markdown("Automatisierte Verarbeitung von Quittungen im **Mein dm**-Ökosystem. (Nur Prototyp-Projekt)")
 st.markdown("---")
 

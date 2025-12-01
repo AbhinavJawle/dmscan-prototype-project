@@ -4,7 +4,7 @@
 ![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-Google_Gemini-4285F4?style=flat&logo=google&logoColor=white)
 
-https://dmscan.streamlit.app/
+https://dm-scan.streamlit.app/
 
 ## 🛍️ Das Business-Szenario (Omnichannel)
 
